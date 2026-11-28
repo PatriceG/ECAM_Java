@@ -30,6 +30,10 @@ jobs:
 
       - name: Install dependencies
         run: nci --loglevel=verbose --foreground-scripts
+        env:
+          #disable playwright browser download to speed up CI
+          #we're only exporting to pdf from the command line
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
 
       - name: Build
         run: nr build --base /${{github.event.repository.name}}/

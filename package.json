@@ -10,13 +10,17 @@
     "export": "slidev export --timeout 2m --wait 10000 --with-clicks false"
   },
   "dependencies": {
-    "@slidev/cli": "^0.49.12",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
-    "slidev-theme-vuetiful": "^0.3.1",
     "vue": "^3.4.30"
   },
   "devDependencies": {
-    "playwright-chromium": "^1.47.1"
+    "@slidev/cli": "^53.2.0",
+    "@slidev/types": "^53.2.0",
+    "playwright-chromium": "^1.47.1",
+    "slidev-theme-vuetiful": "^0.3.1"
+  },
+  "allowScripts": {
+    "playwright-chromium@1.47.1": true
   }
 }

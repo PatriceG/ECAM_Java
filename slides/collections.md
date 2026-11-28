@@ -47,39 +47,43 @@
   }
 </style>
 <table>
-  <tr>
-    <th colspan="6" style="text-align: center;">Implémentations</th>
-  </tr>
-  <tr>
-  <td></td>
-  <td></td>
-  <td><b>Hash Table</b></td>
-  <td><b>Resizable Array</b></td>
-  <td><b>Balanced Tree</b></td>
-  <td><b>Linked List</b></td>
-  </tr>
-  <tr>
-    <th rowspan="3">Interfaces</th>
-    <td><b>Set</b></td>
-    <td><b>HashSet</b></td>
-    <td></td>
-    <td><b>TreeSet</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>List</td>
-    <td></td>
-    <td>ArrayList</td>
-    <td></td>
-    <td>LinkedList</td>
-  </tr>
-  <tr>
-    <td>Map</td>
-    <td>HashMap</td>
-    <td></td>
-    <td>TreeMap</td>
-    <td></td>
-  </tr>
+  <thead>
+    <tr>
+      <th colspan="6" style="text-align: center;">Implémentations</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td><b>Hash Table</b></td>
+      <td><b>Resizable Array</b></td>
+      <td><b>Balanced Tree</b></td>
+      <td><b>Linked List</b></td>
+    </tr>
+    <tr>
+      <th rowspan="3">Interfaces</th>
+      <td><b>Set</b></td>
+      <td><b>HashSet</b></td>
+      <td></td>
+      <td><b>TreeSet</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>List</td>
+      <td></td>
+      <td>ArrayList</td>
+      <td></td>
+      <td>LinkedList</td>
+    </tr>
+    <tr>
+      <td>Map</td>
+      <td>HashMap</td>
+      <td></td>
+      <td>TreeMap</td>
+      <td></td>
+    </tr>
+  </tbody>
 </table>
 
 - Après avoir choisi le type de collection à utiliser (interface) il faut en choisir l'implémentation la plus performante en fonction de l'utilisation envisagée.

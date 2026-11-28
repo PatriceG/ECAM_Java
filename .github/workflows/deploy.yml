@@ -29,7 +29,7 @@ jobs:
         run: npm i -g @antfu/ni
 
       - name: Install dependencies
-        run: nci
+        run: nci --loglevel=verbose --foreground-scripts
 
       - name: Build
         run: nr build --base /${{github.event.repository.name}}/

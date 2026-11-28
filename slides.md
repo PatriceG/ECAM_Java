@@ -16,8 +16,8 @@ transition: slide-left
 # enable MDC Syntax: https://sli.dev/guide/syntax#mdc-syntax
 mdc: true
 
-#enable PDF generation
-download: true
+# PDF generation is opt-in via the build_pdf script.
+download: false
 
 title: Java - Les Points Essentiels
 class: text-center
